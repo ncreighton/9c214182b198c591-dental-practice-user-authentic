@@ -1,0 +1,2 @@
+# 9c214182b198c591-dental-practice-user-authentic
+The dental practice tool you'd build yourself — if you had the time.  Under 1MB. Zero performance impact on browser speed. Privacy-first: all processing stays local, no data sent to third-party servers.  ## What's Included  - Dental Practice User Authentication And Access Control — fully configured and ready to use - One-click activation directly f
